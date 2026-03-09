@@ -1,0 +1,55 @@
+<html>
+
+    <head>
+        <link rel="stylesheet" href="hollow.css">
+        <link rel="stylesheet" href="loginPage.css">
+    </head>
+
+    <body>
+        <div id="mainbox">
+            <div id="loginbox">
+            <img src="hollowknightpics/awwwhollowknight.png">
+                <div class="inputs">
+                    <p>Username:</p>
+                    <input type="text" id="username">
+                </div>
+
+                <div class="inputs">
+                    <p>Password:</p>
+                    <input type="password" id="password">
+                </div>
+                <div>
+                    <button type="button" id="loginbtn">Login</button>
+                </div>
+            </div>
+        </div>
+        <script src="hollowscripts.js"></script>
+        <script>
+            document.getElementById("loginbtn").addEventListener("click",login);
+            let wrongbuzzr = new Audio("hollowknightpics/wrongbuzzer.mp3");            
+            var incorrectMsgs = ["WRONG", "GET OUT", "YOU'RE NOT ALLOWED IN","FALSE","LEAVE!!!!!",">:C"]
+
+            function login() {
+                var inputUser = document.getElementById("username").value;
+                var inputPass = document.getElementById("password").value;
+
+                if(inputUser == "sam" && inputPass == "frazier"){
+                    window.location.assign("about.html");
+                } else{
+                    wrongbuzzr.play();
+                    alert(incorrectMsgs[getrandomint(0,incorrectMsgs.length-1)]);
+                }
+
+            }
+
+            function getrandomint(min, max){
+                const minceil = Math.ceil(min);
+                const maxfloor = Math.floor(max);
+                return Math.floor(Math.random()*(maxfloor-minceil)+minceil)
+            }
+
+        </script>
+        
+    </body>
+
+</html>

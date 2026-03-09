@@ -1,0 +1,63 @@
+<html>
+
+    <head>
+        <link rel="stylesheet" href="hollow.css">
+    </head>
+
+    <body>
+        <div class="menuBar">
+            <img src="hollowknightpics/hollowknightcuteicon.png" alt="hollow knight icon" height="80%" id="menubarIcon">
+            <h1 class="menulabel">Hollow Knight</h1>
+            <button id="about" class="menuBtns">About</button>
+            <button id="faq" class="menuBtns">FAQ</button>
+            <button id="pictures" class="menuBtns">Pictures</button>
+            <button id="video" class="menuBtns">Videos</button>
+            <button id="questions" class="menuBtns">Questions</button>
+        </div>
+
+        <h1 class="titles">QUESTIONS</H1>
+        <div class="centerthis" id="searchBox">
+
+            <input type="text" id="textsearch">
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+        <div id="outputbox">
+
+        </div>
+
+
+
+    <script src="hollowscripts.js"></script>
+    <script>
+        document.getElementById("searchBtn").addEventListener("click",respond)
+        var outputbox = document.getElementById("outputbox")
+        var potentialOutputs = ["Hornet is our main character's half-sister. She has her own game!","The path of pain is a part of the game with extremely hard platforming. Dont do this if you dont want to get mad.","Theres two knights! One is the character we play as, and then theres the Hollow Knight!","<img src='hollowknightpics/milliebleh.jpg' alt='meow' width ='300px'>"]
+
+        function respond(){
+            var inputtxt = document.getElementById("textsearch").value.toUpperCase();
+            var found = false;
+
+        if((inputtxt != "")&&(inputtxt!=" ")){
+
+            for(var i = 0;i<potentialOutputs.length;i++){
+
+                if(potentialOutputs[i].toUpperCase().includes(inputtxt)){
+                    outputbox.innerHTML = potentialOutputs[i];
+                    return;
+                }
+
+            }
+
+        }
+
+            outputbox.innerHTML = "Sorry, we have nothing on that topic? Search for something else?";
+            
+
+        }
+
+    </script>
+    </body>
+
+</html>

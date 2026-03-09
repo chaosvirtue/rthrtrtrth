@@ -1,0 +1,75 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="hollow.css">
+    </head>
+
+    <body>
+        <div class="menuBar">
+            <img src="hollowknightpics/hollowknightcuteicon.png" alt="hollow knight icon" height="80%" id="menubarIcon">
+            <h1 class="menulabel">Hollow Knight</h1>
+            <button id="about" class="menuBtns">About</button>
+            <button id="faq" class="menuBtns">FAQ</button>
+            <button id="pictures" class="menuBtns">Pictures</button>
+            <button id="video" class="menuBtns">Videos</button>
+            <button id="questions" class="menuBtns">Questions</button>
+        </div>
+        <h1 class="titles">Hollow Knight Photos</h1>
+        <img src="hollowknightpics/imgoingtocry.png" alt="quirrel" height="350px" class="picturespics" id="quirrel" style="float:left;">
+        <div class="picsparabox" id="quirrelpara">
+            <h1 class="dontgoinmid">Quirrel's resting place</h1>
+            <p class="picspara">
+               Quirrel is a character that is seen resting at benches at several points in the game, travelling in the same direction as the player. At the end of the game, once he's seen everything, we can find Quirrel here at this lake. After leaving this area, Quirrel vanishes and only leaves his weapon, implying that he killed himself at this lake. The picture also features a Grimmchild, which is just a thing that floats around and attacks for you.
+            </p>
+        </div>
+        <br>
+        <img src="hollowknightpics/cityoftears.png" alt="city of tears" height="350px" class="picturespics" id="tears" style="float:left;">
+        <div class="picsparabox" id="tearspara">
+            <h1 class="dontgoinmid">The City of Tears</h1>
+            <p class="picspara">
+                The City of Tears is the capital of Hallownest. It is always raining here, and it's one of the most important areas in the game. This image shows a fountain at the center of the city that depicts the Hollow Knight (before their corruption) surrounded by the three dreamers, who are tasked to sleep forever to contain the Hollow Knight.
+            </p>
+        </div>
+        <br>
+        <img src="hollowknightpics/omgisthatthehollowknight.png" alt="the hollow knight chained up" height="350px" class="picturespics" id="knight" style="float:left;">
+        <div class="picsparabox" id="knightpara">
+            <h1 class="dontgoinmid">The Hollow Knight's Prison</h1>
+            <p class="picspara">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident voluptates enim aperiam, dolorum molestiae nulla voluptate, illo eius, aliquid sed ipsa atque. Odio reprehenderit, at ipsum velit amet vel odit?
+            </p>
+        </div>
+    <script src="hollowscripts.js"></script>
+    <script>
+var paraboxes = document.getElementsByClassName("picsparabox")
+var imgs = document.getElementsByClassName("picturespics")
+
+for(var i=0;i<imgs.length;i++){
+
+    imgs[i].addEventListener("click",showPara);
+
+}
+
+for(var i=0;i<paraboxes.length;i++){
+
+    paraboxes[i].style.display = "none";
+
+}
+
+function showPara(){
+
+    for(var i = 0;i<paraboxes.length;i++){
+
+        if(paraboxes[i].id == event.target.id+"para"){
+            if(paraboxes[i].style.display == "block"){
+                paraboxes[i].style.display = "none";
+            }else{
+                paraboxes[i].style.display = "block";
+            }
+        }
+
+    }
+
+}
+
+    </script>
+    </body>
+</html>

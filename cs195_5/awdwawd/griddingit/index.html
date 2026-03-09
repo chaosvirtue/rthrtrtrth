@@ -1,0 +1,71 @@
+<html>
+    <head>
+    <style>
+    .title { grid-area: title;}
+    .bodyimg {grid-area:image;}
+    .bodytext {grid-area:bod;
+    }
+    .footing {grid-area:footer}
+
+    #gridding {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: 
+            'title title'
+            'image bod'
+            'footer footer';
+        grid-gap:10px;
+        width:40%;
+        margin-left: auto;
+        margin-right: auto;
+        padding:15px 15px 15px 15px;
+    }
+
+    .mid {
+        height: 560px !important;
+        min-width: calc(50%-5px);
+    }
+
+    #gridding > div{
+        margin:0;
+        height:110px;
+        border: 5px solid black;
+        padding:5px 5px 5px 5px;
+background-color: white;
+    }
+
+    h1 {
+        width:fit-content;
+margin-top: 4%;
+margin-bottom: auto;
+float: left;
+    }
+
+    img#titleimg {
+         float: left;
+        margin-left: 35%;
+    }
+
+    .bodytexttwo{
+        
+        text-indent: 2em!important;
+    }
+    </style>
+    </head>
+
+    <body>
+        <div id="gridding">
+            <div class="title"><img src="../flexbox/lightning-bolt-outline.png" height="100%" id="titleimg"> <h1>title</h1></div>
+            <div class="mid bodyimg "><img src="../flexbox/lightning-bolt-outline.png" width="100%" height="100%"></div>
+            <div class="mid bodytext bodytexttwo">
+                <h2>Heading</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem debitis quam odio similique nihil. Possimus quidem veniam officia, mollitia dolorum laborum accusantium ratione, doloremque facilis aliquam minima sunt? Praesentium, voluptatem!</p>
+
+                <h2>Heading</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem debitis quam odio similique nihil. Possimus quidem veniam officia, mollitia dolorum laborum accusantium ratione, doloremque facilis aliquam minima sunt? Praesentium, voluptatem!</p>
+
+            </div>
+            <div class="footing">foot</div>
+        </div>
+    </body>
+</html>

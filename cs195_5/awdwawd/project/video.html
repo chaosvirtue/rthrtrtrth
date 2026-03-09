@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="hollow.css">
+    </head>
+    <body>
+<div class="menuBar">
+            <img src="hollowknightpics/hollowknightcuteicon.png" alt="hollow knight icon" height="80%" id="menubarIcon">
+            <h1 class="menulabel">Hollow Knight</h1>
+            <button id="about" class="menuBtns">About</button>
+            <button id="faq" class="menuBtns">FAQ</button>
+            <button id="pictures" class="menuBtns">Pictures</button>
+            <button id="video" class="menuBtns">Videos</button>
+            <button id="questions" class="menuBtns">Questions</button>
+        </div>
+        <h1 class="titles">VIDEOS</h1>
+        <div class="centerthis">
+            <label for="videolist" >Which video would you like to see?</label><br>
+            <select name="videolist" id="videolist">
+                <option value="none">None</option>
+                <option value="vid1">Hollow Knight Trailer</option>
+                <option value="vid2">Speedrun of Hollow knight with a crap ton of glitches</option>
+                <option value="vid3">Silksong trailer</option>
+            </select>      
+        </div> 
+        <div class="centerthis">
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/UAO2urG23S4?si=mrCxlYGETbKRRqOu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen id="vid1"></iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/jYZrM_tfKMQ?si=QDgkkX4Stk0z6Y9C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen id="vid2"></iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/6XGeJwsUP9c?si=6lhyflIDqWJUCosJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen id="vid3"></iframe>
+        </div>
+        <script>
+        document.getElementById("videolist").addEventListener("change",showVid)
+        var vidsList = document.getElementsByTagName("iframe");
+        for(var i = 0; i<vidsList.length; i++){
+            vidsList[i].style.display = "none";
+        }
+
+        function showVid(){
+            var newVal = document.getElementById("videolist").value;
+            
+            for(var i = 0; i < vidsList.length; i++) {
+                if(vidsList[i].id == newVal){
+                vidsList[i].style.display = "block";
+                }else {
+                    vidsList[i].style.display = "none";
+                }
+            }
+        }
+
+        </script>
+<script src="hollowscripts.js"></script>
+    </body>
+</html>

@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <style>
+            #theMoney {
+                display: none;
+            }
+
+            #moreMoney {
+                display: none;
+            }
+        </style>
+    </head>
+
+    <body>
+        <h1>show me the money!!</h1>
+        <div id="theMoney">
+            <h2>ok fine heres my money :c</h2>
+            <img id="myMoney" src="pics/bigbigmoney.jpg" alt="the moneyyyy" width="400px">
+            <button id="moreMoneyBtn">I WANT MORE MONEY!!!!</button>
+        </div>
+        <div id="moneyCheck">
+            <input type="text" id="moneyCheckInput"><br>
+            <button id="showme">WHERE IS IT WHERES THE MONEY!!</button>
+        </div>
+        <div id="moreMoney">
+            <h2>GREEDY!!!! GREEDY!!!!!!!!</H2>
+            <img id="moreMoneyPic" src="pics/bigmoneybigger.jpg" alt="more money!!" width="400px">
+            <button id="allDone">ok take your money back</button>
+        </div>
+
+        <script>
+            document.getElementById("showme").addEventListener("click",showme);
+            document.getElementById("moreMoneyBtn").addEventListener("click",showmemore);
+            document.getElementById("allDone").addEventListener("click",resetdamoney);
+            var moneyMainEl = document.getElementById("theMoney");
+            var moneyCheckEl = document.getElementById("moneyCheck");
+            var moreMoneyEl = document.getElementById("moreMoney");
+            var moreMoneyElBtn = document.getElementById("moreMoneyBtn");
+
+            function showme(){
+                var textInput = document.getElementById("moneyCheckInput").value;
+                if(textInput == "PLS MONEY"){
+                    moneyMainEl.style.display = "block";
+                    moneyCheckEl.style.display = "none";
+                }
+                else {
+                    alert("WRONG!!!! GET OUT");
+                }
+            }
+
+            function showmemore(){
+                moreMoneyEl.style.display = "block";
+                moreMoneyElBtn.style.display="none";
+
+            }
+
+            function resetdamoney(){
+                moneyMainEl.style.display="none";
+                moreMoneyElBtn.style.display="block";
+                moreMoneyEl.style.display="none";
+                moneyCheckEl.style.display="block";
+                document.getElementById("moneyCheckInput").value="";
+            }
+        </script>
+    </body>
+</html>
